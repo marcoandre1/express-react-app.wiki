@@ -1,0 +1,1 @@
+If security is a concern for your app, you should look at <https://www.pluralsight.com/authors/troy-hunt>, or any other security resources. This application is not intended to be used for logins, store passwords, confidential data, etc.  
